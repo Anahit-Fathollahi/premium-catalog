@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: #fafaf9; color: #18181b; font-family: var(--font-geist-sans), sans-serif; }
+button, input, select { font: inherit; }
+::selection { background: #f3c9b9; color: #18181b; }
+
+@layer components {
+  .container-shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .eyebrow { @apply text-[10px] font-semibold uppercase tracking-[0.22em] text-muted; }
+  .button-dark { @apply rounded-full bg-ink px-6 py-3 text-xs font-semibold tracking-wide text-white transition duration-200 hover:bg-zinc-700 disabled:opacity-50; }
+  .button-light { @apply rounded-full border border-stone-300 bg-transparent px-6 py-3 text-xs font-semibold tracking-wide text-ink transition hover:border-ink; }
+  .field-input { @apply h-11 w-full rounded-full border border-stone-200 bg-white px-5 text-sm outline-none transition placeholder:text-stone-400 focus:border-zinc-500; }
+  .field-select { @apply h-11 rounded-full border border-stone-200 bg-white px-4 text-xs outline-none focus:border-zinc-500; }
+  .icon-button { @apply grid size-10 place-items-center rounded-full border border-stone-200 transition hover:border-ink hover:bg-white; }
+}
+.hero-panel { background: linear-gradient(115deg, #eee8df 0%, #f5eee7 48%, #e8ddd2 100%); }
+.hero-orb { background: radial-gradient(circle at 35% 35%, rgba(255,255,255,.55), rgba(217,119,87,.09) 60%, transparent 70%); }
